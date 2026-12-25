@@ -695,7 +695,7 @@ describe('GameBoard', () => {
           });
     });
     // Ship assignment tests
-    describe('Test that an assigned ship can be sunk', () => {
+    describe('Test that an assigned ship can be sunk', () => {1
         test.each([['4,1', '4,2', '4,3', '4,4']])(
             'Test that the game board has a sunk ship assigned to a location verifying change in ship state',
             (node1, node2, node3, node4) => {
